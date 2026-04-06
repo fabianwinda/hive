@@ -10,7 +10,8 @@
   <a href="pt.md">Português</a> |
   <a href="ja.md">日本語</a> |
   <a href="ru.md">Русский</a> |
-  <a href="ko.md">한국어</a>
+  <a href="ko.md">한국어</a> |
+  <a href="de.md">Deutsch</a>
 </p>
 
 <p align="center">
